@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:sites": "npm run build && node scripts/prepare-sites-artifact.mjs",
+    "data:add-daily-words": "node scripts/add-daily-words.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
