@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Dutch Urdu Dictionary">
+  <rect width="512" height="512" fill="#0f766e"/>
+  <circle cx="256" cy="256" r="184" fill="#f8fafc"/>
+  <path d="M162 141c0-18.8 15.2-34 34-34h120c18.8 0 34 15.2 34 34v230c0 18.8-15.2 34-34 34H196c-18.8 0-34-15.2-34-34V141z" fill="#ccfbf1"/>
+  <path d="M203 166h106v28H203v-28zm0 62h106v28H203v-28zm0 62h70v28h-70v-28z" fill="#0f766e"/>
+  <text x="256" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="82" font-weight="800" fill="#134e4a">DU</text>
+</svg>
